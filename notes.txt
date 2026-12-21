@@ -1,0 +1,91 @@
+machine - is a dummy device , we can give commands to the machine 
+for do some task..
+
+also a electronic device , (binary number (0,1));
+
+
+translator - it convert human language to  machine language and
+also convert machine language to human language 
+
+
+high - mid - low - 
+
+compilor - ye pure code ko ek saath read krta hai or ek saath execute 
+bhi krta hai  
+
+interpretor - ye code ko line by line read krta hai or line by line 
+execute bhi krt hai !
+
+what is Program ?
+what is Programming?
+
+
+we can give command/instruction by write some programe and this programe
+can be in (c, c++, java, python , javaScript).... are called Programming
+
+variable - value should be varies 
+note - ye loyal nhi hota 
+
+syntax - set of rules  
+
+
+comments - hm code ko more readblity dene ke liye comments use krte hai 
+
+comments ko complier read to karega lekin execute nhi krta karega!..
+1 - single line - // 
+2 - multi line -  /* code */.
+
+
+notes - javaScript mai hamne data type define nhi krna padta hai 
+sirf hame batana hota hai ki value variable hoga ya constant
+
+int a = 34; 
+
+
+
+constant - value should not be changed!
+ye loyal hota hai like (mummy)
+
+
+how to write variable :
+syntax - 
+var a = 45; - global scope || old 
+let b = 45; - local/block scope || ES6
+const c = 67; block scope
+
+
+= value Assign krna
+imp notes - ye humesa RHS jo value hai usko
+LHS me store krega always
+
+we can't create a variable with same name 
+in global scope
+
+= se pehle LHS me  hmesa  variable hi hona chahiye
+operator  :- there are some operators
+1. arithmatic operators
+> unary operand
+> binary operand
+> ternary operand
+// operator -- me saare operator priority wise kaam karta hai
+
+
+
+DATA TYPES -:
+1. primitive
+non- primitive
+
+
+
+
+
+
+
+
+-----------logical operator-------------
+agar humne kisi bhi logical operator ko print karaya to results always true ya false milega
+// logical
+
+
+//agar condition true hua to always if ke ander bali code execu
+agar
